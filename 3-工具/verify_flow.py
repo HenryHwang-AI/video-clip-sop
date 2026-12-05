@@ -22,7 +22,9 @@ need = ["AGENTS.md", "CLAUDE.md", "README.md", "配置模板.json", "启动问�
         *[f"3-工具/环节/{n}.md" for n in ("0-整理", "1-复盘选片", "2-剪辑", "3-看片", "4-文案", "5-封面", "6-发布", "7-数据复盘")],
         "3-工具/db.py", "3-工具/watch.py", "3-工具/脚本/intake.py", "3-工具/check_env.py", "3-工具/脚本/transcribe.sh",
         "3-工具/脚本/compact.py", "3-工具/脚本/segs.py", "3-工具/脚本/make_covers.py", "3-工具/模板/cover_prompt.md",
-        "3-工具/工作台/server.py", "3-工具/工作台/index.html", "3-工具/脚本/autorun.sh"]
+        "3-工具/工作台/server.py", "3-工具/工作台/index.html", "3-工具/脚本/autorun.sh",
+        "3-工具/脚本/build_mac_app.sh", "3-工具/mac应用/launcher.py",
+        "macos/WorkbenchApp/main.swift", "macos/Info.plist", "macos/README.md"]
 miss = [f for f in need if not (ROOT / f).exists()]
 check("A1 必需文件齐全", not miss, "缺:" + ",".join(miss) if miss else f"{len(need)} 个")
 cfgp = ROOT / "配置.json"

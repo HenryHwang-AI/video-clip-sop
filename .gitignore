@@ -39,6 +39,13 @@ Thumbs.db
 工作区/*
 !工作区/README.md
 
+# 在 Mac 上构建的应用（含本机项目路径，不要提交）
+dist/
+*.app
+
+__pycache__/
+*.pyc
+
 # 临时媒体
 *.mp4
 *.mov
